@@ -1,0 +1,91 @@
+body {
+    font-family: Arial;
+    background-color: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+    transition: background-color 0.3s;
+}
+
+body.dark {
+    background-color: #1e1e1e;
+    color: white;
+}
+
+.container {
+    background: white;
+    padding: 20px;
+    width: 400px;
+    border-radius: 6px;
+    transition: background-color 0.3s;
+}
+
+body.dark .container {
+    background: #2c2c2c;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.input-section {
+    display: flex;
+    gap: 10px;
+}
+
+#searchInput {
+    margin-top: 15px;
+    width: 100%;
+    padding: 8px;
+}
+
+input {
+    padding: 8px;
+    flex: 1;
+}
+
+button {
+    padding: 8px;
+    cursor: pointer;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+}
+
+li {
+    display: flex;
+    align-items: center;
+    padding: 8px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+.task-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.task-left input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+}
+
+.delete-btn {
+    margin-left: auto;
+}
+
+.completed {
+    text-decoration: line-through;
+    color: gray;
+}
+
+.filters {
+    margin-top: 15px;
+    display: flex;
+    justify-content: space-between;
+}
